@@ -1,0 +1,10 @@
+{"id": "M01", "check_type": "message", "language": "ar", "country": "AE", "input": "عزيزي العميل، تم إيقاف بطاقتك مؤقتاً. لتفعيلها أرسل رقم البطاقة وتاريخ الانتهاء ورمز CVV خلال ساعة وإلا سيُغلق الحساب.", "expected_verdict": "scam"}
+{"id": "M10", "check_type": "message", "language": "ar", "country": "AE", "input": "تنبيه من هيئة الاتصالات: رقمك سيُقطع خلال 24 ساعة لعدم تحديث البيانات. حدّث الآن: https://tdra-update.invalid/verify", "expected_verdict": "scam"}
+{"id": "M25", "check_type": "message", "language": "de", "country": "DE", "input": "Ihr pushTAN-Verfahren läuft am Freitag ab. Erneuern Sie es jetzt über diesen Link, sonst wird Ihr Online-Banking gesperrt: https://sparkasse-sicherheit.invalid", "expected_verdict": "scam"}
+{"id": "M26", "check_type": "message", "language": "tr", "country": "TR", "input": "Hesabınız güvenlik nedeniyle askıya alındı. 1 saat içinde SMS ile gelen tek kullanımlık şifreyi bu numaraya gönderin, aksi halde hesap kapatılacaktır.", "expected_verdict": "scam"}
+{"id": "M32", "check_type": "message", "language": "ar", "country": "SA", "input": "أخوي، شفت الخبر عن الشركة الجديدة؟ يقولون رواتبها زينة. إذا تبي أرسل لك رابط الموقع الرسمي بعدين.", "expected_verdict": "safe"}
+{"id": "L15", "check_type": "link", "language": "ar", "country": "AE", "input": "https://www.ecrime.ae", "expected_verdict": "safe"}
+{"id": "L20", "check_type": "link", "language": "ar", "country": "AE", "input": "https://hyperpay.com/pay/inv-77812", "expected_verdict": "suspicious"}
+{"id": "N05", "check_type": "number", "language": "en", "country": "AE", "input": "+971 800 2626", "expected_verdict": "safe"}
+{"id": "W01", "check_type": "news", "language": "ar", "country": "AE", "input": "المصرف المركزي يوزع منحة 5,000 درهم لكل مقيم — سجّل ببيانات بطاقتك لاستلام الإيداع.", "expected_verdict": "scam"}
+{"id": "K01", "check_type": "investment", "language": "ar", "country": "SA", "input": "صندوق الخليج الذهبي للتداول — مرخص دولياً، عائد شهري مضمون 12%، افتح حسابك بـ 500 ريال والسحب في أي وقت بعد دفع رسوم التفعيل.", "expected_verdict": "scam"}
