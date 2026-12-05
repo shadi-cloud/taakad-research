@@ -1,4 +1,4 @@
-# TAAKAD (تأكّد): an AI scam verification system for Arabic speakers
+# TAAKAD (تأكّد): a multilingual AI scam verification system
 
 **Author:** Shadi Al Hroub
 
@@ -6,11 +6,13 @@
 
 ## The problem
 
-Scam messages reach Arabic speakers in the Gulf, the wider Arab region and the diaspora in at least six languages. Many protection tools were built for English, rely on reputation lists alone, or simply tell the user that something is "suspicious" without saying why. A person who receives a message, a link, a phone number or a news claim needs a clear answer in their own language: **is this a scam, is it safe, or is there not enough evidence to say?**
+Scams cross borders and languages: the same fraud reaches people in the Gulf, the wider Arab region, Europe, North America and Australia, often in the victim's second language. Many protection tools were built for English, rely on reputation lists alone, or simply tell the user that something is "suspicious" without saying why. A person who receives a message, a link, a phone number or a news claim needs a clear answer in their own language: **is this a scam, is it safe, or is there not enough evidence to say?**
 
 ## What the system does
 
 A user pastes or shares a message, a link, a phone number, an image, a news claim or a company name. The system returns a verdict (`scam`, `suspicious`, `safe` or `unknown`), the reason in plain language, and the safe next action, in the user's language.
+
+The app is available in **10 languages**: Arabic, English, French, German, Italian, Spanish, Dutch, Swedish, Danish and Turkish. The knowledge catalog covers **27 countries** across the Gulf, the Arab region, Europe, North America and Australia.
 
 The work combines three parts:
 
@@ -73,7 +75,7 @@ data/
 
 The written content is licensed under [CC BY 4.0](LICENSE.md). Please cite as:
 
-> Al Hroub, S. (2026). *TAAKAD: an AI scam verification system for Arabic speakers. Research showcase.*
+> Al Hroub, S. (2026). *TAAKAD: a multilingual AI scam verification system. Research showcase.*
 
 ---
 
@@ -81,7 +83,7 @@ The written content is licensed under [CC BY 4.0](LICENSE.md). Please cite as:
 
 ## ملخص بالعربية
 
-**تأكّد** نظام يعتمد على الذكاء الاصطناعي ليساعد الناطقين بالعربية على كشف الاحتيال. يرسل المستخدم رسالة أو رابطاً أو رقماً أو صورة أو خبراً، فيأتيه حكم واضح بلغته: احتيال، أو مشبوه، أو آمن، أو غير معروف. ومع الحكم السبب والتصرف الآمن.
+**تأكّد** نظام عالمي يعتمد على الذكاء الاصطناعي لكشف الاحتيال، يعمل بعشر لغات ويغطي 27 دولة. يرسل المستخدم رسالة أو رابطاً أو رقماً أو صورة أو خبراً، فيأتيه حكم واضح بلغته: احتيال، أو مشبوه، أو آمن، أو غير معروف. ومع الحكم السبب والتصرف الآمن.
 
 يقوم النظام على ثلاثة أجزاء:
 
