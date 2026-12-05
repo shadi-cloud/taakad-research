@@ -1,6 +1,7 @@
 # TAAKAD (تأكّد): an AI scam verification system for Arabic speakers
 
 **Author:** Shadi Al Hroub
+
 **Status:** live on the App Store and Google Play. This repository is a research showcase. It documents the method, the evaluation and a sample of the data. The production source code is private.
 
 ## The problem
